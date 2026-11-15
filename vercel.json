@@ -43,6 +43,10 @@
     {
       "source": "/apartment/:path*",
       "destination": "https://apartment-ten-umber.vercel.app/apartment/:path*"
+    },
+    {
+      "source": "/chinese",
+      "destination": "/chinese/index.html"
     }
   ]
 }

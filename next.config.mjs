@@ -58,6 +58,11 @@ const nextConfig = {
         source: '/apartment/:path*',
         destination: 'https://apartment-ten-umber.vercel.app/apartment/:path*',
       },
+      // Chinese — Mandarin Flash Cards (static page in public/chinese, source: ericblo/chinese)
+      {
+        source: '/chinese',
+        destination: '/chinese/index.html',
+      },
     ]
   },
 }
