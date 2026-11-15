@@ -26,7 +26,11 @@
     },
     {
       "source": "/pajtim",
-      "destination": "/pajtim/index.html"
+      "destination": "https://pajtim.vercel.app/"
+    },
+    {
+      "source": "/pajtim/:path*",
+      "destination": "https://pajtim.vercel.app/:path*"
     },
     {
       "source": "/thetiltedtimes",

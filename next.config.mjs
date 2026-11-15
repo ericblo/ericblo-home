@@ -35,10 +35,14 @@ const nextConfig = {
         source: '/underthecanopy/:path*',
         destination: 'https://ruins-under-the-canopy.vercel.app/:path*',
       },
-      // Pajtim — Move the Sun (static page in public/pajtim)
+      // Pajtim — Move the Sun (ericblo/pajtim)
       {
         source: '/pajtim',
-        destination: '/pajtim/index.html',
+        destination: 'https://pajtim.vercel.app/',
+      },
+      {
+        source: '/pajtim/:path*',
+        destination: 'https://pajtim.vercel.app/:path*',
       },
       // The Tilted Times
       {
