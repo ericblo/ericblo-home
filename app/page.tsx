@@ -9,6 +9,7 @@ const PROJECTS: Project[] = [
   { slug: 'thebestpeople', place: 'Washington, DC', lat: 38.9, lon: -77.04 },
   { slug: 'balticway', place: 'The Baltics', lat: 56.95, lon: 24.1 },
   { slug: 'pajtim', place: 'Kosovo', lat: 42.6, lon: 20.9 },
+  { slug: 'chinese', place: 'Shanghai', lat: 31.23, lon: 121.47 },
 ]
 
 function usePrefersReducedMotion() {
