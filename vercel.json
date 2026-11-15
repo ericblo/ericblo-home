@@ -50,7 +50,11 @@
     },
     {
       "source": "/chinese",
-      "destination": "/chinese/index.html"
+      "destination": "https://chinese-lac.vercel.app/"
+    },
+    {
+      "source": "/chinese/:path*",
+      "destination": "https://chinese-lac.vercel.app/:path*"
     }
   ]
 }
