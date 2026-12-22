@@ -50,7 +50,7 @@ export default function Home() {
   )
 
   return (
-    <main className="relative flex h-dvh w-full flex-col overflow-hidden bg-[#04060a] text-white">
+    <main className="relative flex min-h-svh w-full flex-col overflow-hidden md:h-dvh bg-[#04060a] text-white">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(58,88,140,0.17),transparent_62%)]"
@@ -60,15 +60,23 @@ export default function Home() {
         <h1 className="text-lg font-semibold tracking-tight">eric blohm</h1>
       </header>
 
-      <div className="home-fade relative min-h-0 flex-1" style={{ animationDuration: '1.4s' }}>
-        <Globe
-          projects={PROJECTS}
-          active={active}
-          onActiveChange={setActive}
-          focus={focus}
-          onOpen={open}
-          reducedMotion={reducedMotion}
-        />
+      {/* On phones the globe's space depends on the screen, never on the length of the
+          project list: a longer list scrolls below it. 116vw is the height at which the
+          globe's size is limited by the screen's width alone (see the camera in Globe). */}
+      <div
+        className="home-fade relative min-h-[85svh] flex-1 portrait:min-h-[116vw] md:min-h-0 md:portrait:min-h-0"
+        style={{ animationDuration: '1.4s' }}
+      >
+        <div className="absolute inset-0">
+          <Globe
+            projects={PROJECTS}
+            active={active}
+            onActiveChange={setActive}
+            focus={focus}
+            onOpen={open}
+            reducedMotion={reducedMotion}
+          />
+        </div>
       </div>
 
       {/* A plain list of the same projects: visible on phones, where dots are hard to
