@@ -72,11 +72,11 @@ const nextConfig = {
       // Mandarin Flash Cards (ericblo/chinese)
       {
         source: '/mandarin',
-        destination: 'https://chinese-lac.vercel.app/',
+        destination: 'https://mandarin-ericblo.vercel.app/',
       },
       {
         source: '/mandarin/:path*',
-        destination: 'https://chinese-lac.vercel.app/:path*',
+        destination: 'https://mandarin-ericblo.vercel.app/:path*',
       },
     ]
   },
