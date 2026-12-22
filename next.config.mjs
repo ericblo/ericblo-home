@@ -6,6 +6,13 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // Keep links to the old address working.
+  async redirects() {
+    return [
+      { source: '/chinese', destination: '/mandarin', permanent: false },
+      { source: '/chinese/:path*', destination: '/mandarin/:path*', permanent: false },
+    ]
+  },
   async rewrites() {
     return [
       // Baltic Way
@@ -62,13 +69,13 @@ const nextConfig = {
         source: '/apartment/:path*',
         destination: 'https://apartment-ten-umber.vercel.app/apartment/:path*',
       },
-      // Chinese — Mandarin Flash Cards (ericblo/chinese)
+      // Mandarin Flash Cards (ericblo/chinese)
       {
-        source: '/chinese',
+        source: '/mandarin',
         destination: 'https://chinese-lac.vercel.app/',
       },
       {
-        source: '/chinese/:path*',
+        source: '/mandarin/:path*',
         destination: 'https://chinese-lac.vercel.app/:path*',
       },
     ]

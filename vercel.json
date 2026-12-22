@@ -49,11 +49,11 @@
       "destination": "https://apartment-ten-umber.vercel.app/apartment/:path*"
     },
     {
-      "source": "/chinese",
+      "source": "/mandarin",
       "destination": "https://chinese-lac.vercel.app/"
     },
     {
-      "source": "/chinese/:path*",
+      "source": "/mandarin/:path*",
       "destination": "https://chinese-lac.vercel.app/:path*"
     }
   ]
