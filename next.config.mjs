@@ -69,7 +69,7 @@ const nextConfig = {
         source: '/apartment/:path*',
         destination: 'https://apartment-ten-umber.vercel.app/apartment/:path*',
       },
-      // Mandarin Flash Cards (ericblo/chinese)
+      // Mandarin Flash Cards (ericblo/mandarin)
       {
         source: '/mandarin',
         destination: 'https://mandarin-ericblo.vercel.app/',
